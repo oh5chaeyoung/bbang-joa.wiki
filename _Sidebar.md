@@ -11,4 +11,4 @@
 - [Exception 예외처리](https://github.com/oh5chaeyoung/bbang-joa/wiki/Exception-%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC)
 
 ### :star2: Trouble Shooting 트러블슈팅
-- [이메일 인증 서비스에 ElastiCache Redis 적용하기](https://github.com/oh5chaeyoung/bbang-joa/wiki/AWS-ElastiCache-Redis-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [이메일 인증 서비스에 ElastiCache Redis 적용하기](https://github.com/oh5chaeyoung/bbang-joa/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90-ElastiCache-Redis-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
