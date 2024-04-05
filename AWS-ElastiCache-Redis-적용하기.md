@@ -1,4 +1,3 @@
-# 1. AWS ElastiCache Redis 적용하기
 ### 문제
 
 - 메일 전송O
