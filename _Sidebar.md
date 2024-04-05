@@ -1,0 +1,8 @@
+### :house: [HOME](https://github.com/oh5chaeyoung/bbang-joa/wiki)
+### :hammer: [Architecture 아키텍처](https://github.com/oh5chaeyoung/bbang-joa/wiki/Architecture-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+### :page_with_curl: API 명세서
+- [사용자](https://github.com/oh5chaeyoung/bbang-joa/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EC%82%AC%EC%9A%A9%EC%9E%90)
+- [레시피](https://github.com/oh5chaeyoung/bbang-joa/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EB%A0%88%EC%8B%9C%ED%94%BC)
+- [블로그](https://github.com/oh5chaeyoung/bbang-joa/wiki/%5BAPI-%EB%AA%85%EC%84%B8%EC%84%9C%5D-%EB%B8%94%EB%A1%9C%EA%B7%B8)
+### :star2: Trouble Shooting 트러블슈팅
+- [ElastiCache Redis 적용하기](https://github.com/oh5chaeyoung/bbang-joa/wiki/AWS-ElastiCache-Redis-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
